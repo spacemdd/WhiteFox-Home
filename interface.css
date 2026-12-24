@@ -1,0 +1,58 @@
+h1 {
+    text-align: center;
+    position: relative;
+    top: 150px;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 img {
+    width: 200px;
+    height: auto;
+    pointer-events: none;
+}
+
+body {
+    background-color: #000000;
+}   
+
+form {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 175px;
+}
+
+input {
+    width: 600px;
+    height: 30px;
+    border-radius: 15px;
+    padding: 0 35px;
+    color: white;
+    background-image: url("assets/search-clean.svg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-origin: border-box;
+    background-color: #1e1e1e;
+    border: 1px solid transparent;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 0 40px;
+    transition: border-color 0.1s ease-in, box-shadow 0.1s ease-in;
+}
+
+input:hover {
+    border-color: #ffffff;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ffffff;
+}
+
+input:focus-visible {
+    border-color: #ffffff;
+}
